@@ -51,3 +51,4 @@ Or alternatively, make `StoreTagClass` itself extend `Context.Tag` such that the
 - Note: this is NOT EOP-specific — reproduces with and without `exactOptionalPropertyTypes`
 
 ## Related Issue
+https://github.com/livestorejs/livestore/issues/1103
