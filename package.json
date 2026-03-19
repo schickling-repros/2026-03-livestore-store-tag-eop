@@ -1,0 +1,15 @@
+{
+  "name": "livestore-store-tag-eop-repro",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "effect": "3.20.0"
+  },
+  "devDependencies": {
+    "typescript": "5.8.3"
+  }
+}
